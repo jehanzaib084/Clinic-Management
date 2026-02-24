@@ -1,0 +1,94 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+@font-face {
+  font-family: NunitoLight;
+  src: url('./assets/fonts/Nunito/static/Nunito-Light.ttf');
+}
+
+@font-face {
+  font-family: NunitoReg;
+  src: url("./assets/fonts/Nunito/static/Nunito-Regular.ttf");
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+body{
+  
+  /* background-image: url('./assets/img/14731307_rm218-bb-07.jpg'); */
+  /* background-color: rgb(54, 33, 33); */
+  /* background-position: center; */
+  /* background-size: cover; */
+  /* background-repeat: no-repeat; */
+  overflow: hidden;
+  background-color: #fff;
+}
+/* Unified custom scrollbar for all scrollable elements */
+:root{
+  --sb-thumb: #0b63b7;
+  --sb-track: rgba(0,0,0,0.04);
+  --sb-bg: #ffffff;
+}
+
+/* WebKit browsers */
+*::-webkit-scrollbar{
+  width: 12px;
+  height: 12px;
+}
+
+*::-webkit-scrollbar-track{
+  background: var(--sb-bg);
+  box-shadow: inset 0 0 0 1px var(--sb-track);
+  border-radius: 30px;
+}
+
+*::-webkit-scrollbar-thumb{
+  background-color: var(--sb-thumb);
+  border-radius: 30px;
+  border: 4px solid transparent;
+  background-clip: padding-box;
+}
+
+*::-webkit-scrollbar-corner{
+  background: var(--sb-bg);
+  border-radius: 30px;
+}
+
+*::-webkit-scrollbar-button{
+  display: none;
+  height: 0;
+  width: 0;
+}
+
+/* Firefox */
+*{
+  scrollbar-width: thin;
+  scrollbar-color: var(--sb-thumb) var(--sb-bg);
+}
+/* body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+} */
